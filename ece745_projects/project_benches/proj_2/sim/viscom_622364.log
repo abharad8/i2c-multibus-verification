@@ -1,0 +1,2 @@
+** Error (suppressible): (vopt-13276) ../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_test.svh(28:4): Could not find field/method name (report) in 'scoreboard' of 'env.scoreboard.report'.
+Optimization failed

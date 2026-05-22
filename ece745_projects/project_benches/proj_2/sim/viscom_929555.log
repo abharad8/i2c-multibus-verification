@@ -1,0 +1,2 @@
+** Error (suppressible): ../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_test.svh(17): (vopt-13266) No actual value has been specified for a formal argument 'i2c_agt' that does not have a default value.
+Optimization failed

@@ -1,0 +1,679 @@
+# VISUALIZERROOT = '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/linux_x86_64/VisualizerRls'
+# USER = 'abharad8'
+# Siemens software version 2025.1_1 (Build on Feb 13 2025)
+# Unpublished work. Copyright 2026 Siemens
+
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -do {set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do} -statslog qrun.out/stats_log qrun_opt -appendlog -l run.log
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+livesim+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -statslog qrun.out/stats_log qrun_opt -appendlog 
+# Start time: 15:08:53 on Feb 27,2026
+# Loading Siemens Visualizer shared object '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/libqvisualizer.so'
+
+# Initiating qwavedb class logging
+
+
+# Done initiating qwavedb class logging
+# //  Questa Sim-64
+# //  Version 2025.1_1 linux_x86_64 Feb 13 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.top(fast)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+
+# 15:09:22: Loading design data...
+# 15:09:22: Loaded  design units
+# 15:09:22: Loaded  design hierarchy
+# Warning: The wave file cannot be loaded because either the simulation has not yet logged any data, or qwavedb logging has not been enabled.
+# set IterationLimit 140000
+# 140000
+# set NoQuitOnFinish 1
+# 1
+# coverage attribute -name TESTNAME -value test_top
+
+# coverage save -onexit test_top.ucdb
+
+# do wave.do
+# 15:09:35: Loading waveform header...
+# 15:09:35: Loaded  waveform header
+# Static tasks and functions will be logged.
+# 	Arrays of 1 unpacked dimension inside classes will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb class logging
+# 
+# 	Loading class filter file '/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/bin/../linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt'
+# 
+# qwavedb_dumpvars: Done initiating qwavedb class logging
+# 	Arrays of 1 unpacked dimension will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb waveform capturing
+# 
+# Info: Enabling parallel (multi-threaded) wave dumping.
+# 
+# qwavedb_dumpvars: Done initiating qwavedb waveform capturing
+# 
+
+# =============== 32 WRITES ===============
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{0}		 Time:            19417500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{1}		 Time:            39283500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{2}		 Time:            59149500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{3}		 Time:            79015500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{4}		 Time:            98881500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{5}		 Time:           118747500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{6}		 Time:           138613500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{7}		 Time:           158479500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{8}		 Time:           178345500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{9}		 Time:           198211500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{10}		 Time:           218077500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{11}		 Time:           237943500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{12}		 Time:           257809500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{13}		 Time:           277675500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{14}		 Time:           297541500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{15}		 Time:           317407500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{16}		 Time:           337273500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{17}		 Time:           357139500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{18}		 Time:           377005500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{19}		 Time:           396871500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{20}		 Time:           416737500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{21}		 Time:           436603500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{22}		 Time:           456469500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{23}		 Time:           476335500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{24}		 Time:           496201500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{25}		 Time:           516067500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{26}		 Time:           535933500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{27}		 Time:           555799500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{28}		 Time:           575665500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{29}		 Time:           595531500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{30}		 Time:           615397500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{31}		 Time:           635263500
+# ---------------------------------------
+# 
+# =============== 32 READS ===============
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{100}		 Time:           655129500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{101}		 Time:           674994500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{102}		 Time:           694859500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{103}		 Time:           714724500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{104}		 Time:           734589500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{105}		 Time:           754454500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{106}		 Time:           774319500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{107}		 Time:           794184500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{108}		 Time:           814049500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{109}		 Time:           833914500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{110}		 Time:           853779500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{111}		 Time:           873644500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{112}		 Time:           893509500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{113}		 Time:           913374500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{114}		 Time:           933239500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{115}		 Time:           953104500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{116}		 Time:           972969500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{117}		 Time:           992834500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{118}		 Time:          1012699500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{119}		 Time:          1032564500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{120}		 Time:          1052429500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{121}		 Time:          1072294500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{122}		 Time:          1092159500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{123}		 Time:          1112024500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{124}		 Time:          1131889500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{125}		 Time:          1151754500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{126}		 Time:          1171619500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{127}		 Time:          1191484500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{128}		 Time:          1211349500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{129}		 Time:          1231214500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{130}		 Time:          1251079500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{131}		 Time:          1270944500
+# ---------------------------------------
+# 
+# ======= ALTERNATING 64 WRITES & WRITES=======
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{64}		 Time:          1290811500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{63}		 Time:          1310676500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{65}		 Time:          1330542500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{62}		 Time:          1350407500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{66}		 Time:          1370273500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{61}		 Time:          1390138500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{67}		 Time:          1410004500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{60}		 Time:          1429869500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{68}		 Time:          1449735500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{59}		 Time:          1469600500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{69}		 Time:          1489466500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{58}		 Time:          1509331500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{70}		 Time:          1529197500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{57}		 Time:          1549062500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{71}		 Time:          1568928500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{56}		 Time:          1588793500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{72}		 Time:          1608659500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{55}		 Time:          1628524500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{73}		 Time:          1648390500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{54}		 Time:          1668255500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{74}		 Time:          1688121500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{53}		 Time:          1707986500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{75}		 Time:          1727852500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{52}		 Time:          1747717500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{76}		 Time:          1767583500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{51}		 Time:          1787448500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{77}		 Time:          1807314500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{50}		 Time:          1827179500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{78}		 Time:          1847045500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{49}		 Time:          1866910500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{79}		 Time:          1886776500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{48}		 Time:          1906641500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{80}		 Time:          1926507500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{47}		 Time:          1946372500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{81}		 Time:          1966238500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{46}		 Time:          1986103500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{82}		 Time:          2005969500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{45}		 Time:          2025834500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{83}		 Time:          2045700500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{44}		 Time:          2065565500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{84}		 Time:          2085431500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{43}		 Time:          2105296500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{85}		 Time:          2125162500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{42}		 Time:          2145027500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{86}		 Time:          2164893500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{41}		 Time:          2184758500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{87}		 Time:          2204624500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{40}		 Time:          2224489500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{88}		 Time:          2244355500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{39}		 Time:          2264220500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{89}		 Time:          2284086500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{38}		 Time:          2303951500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{90}		 Time:          2323817500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{37}		 Time:          2343682500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{91}		 Time:          2363548500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{36}		 Time:          2383413500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{92}		 Time:          2403279500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{35}		 Time:          2423144500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{93}		 Time:          2443010500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{34}		 Time:          2462875500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{94}		 Time:          2482741500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{33}		 Time:          2502606500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{95}		 Time:          2522472500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{32}		 Time:          2542337500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{96}		 Time:          2562203500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{31}		 Time:          2582068500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{97}		 Time:          2601934500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{30}		 Time:          2621799500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{98}		 Time:          2641665500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{29}		 Time:          2661530500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{99}		 Time:          2681396500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{28}		 Time:          2701261500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{100}		 Time:          2721127500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{27}		 Time:          2740992500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{101}		 Time:          2760858500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{26}		 Time:          2780723500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{102}		 Time:          2800589500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{25}		 Time:          2820454500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{103}		 Time:          2840320500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{24}		 Time:          2860185500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{104}		 Time:          2880051500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{23}		 Time:          2899916500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{105}		 Time:          2919782500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{22}		 Time:          2939647500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{106}		 Time:          2959513500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{21}		 Time:          2979378500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{107}		 Time:          2999244500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{20}		 Time:          3019109500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{108}		 Time:          3038975500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{19}		 Time:          3058840500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{109}		 Time:          3078706500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{18}		 Time:          3098571500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{110}		 Time:          3118437500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{17}		 Time:          3138302500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{111}		 Time:          3158168500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{16}		 Time:          3178033500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{112}		 Time:          3197899500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{15}		 Time:          3217764500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{113}		 Time:          3237630500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{14}		 Time:          3257495500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{114}		 Time:          3277361500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{13}		 Time:          3297226500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{115}		 Time:          3317092500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{12}		 Time:          3336957500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{116}		 Time:          3356823500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{11}		 Time:          3376688500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{117}		 Time:          3396554500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{10}		 Time:          3416419500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{118}		 Time:          3436285500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{9}		 Time:          3456150500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{119}		 Time:          3476016500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{8}		 Time:          3495881500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{120}		 Time:          3515747500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{7}		 Time:          3535612500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{121}		 Time:          3555478500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{6}		 Time:          3575343500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{122}		 Time:          3595209500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{5}		 Time:          3615074500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{123}		 Time:          3634940500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{4}		 Time:          3654805500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{124}		 Time:          3674671500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{3}		 Time:          3694536500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{125}		 Time:          3714402500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{2}		 Time:          3734267500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{126}		 Time:          3754133500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{1}		 Time:          3773998500
+# ---------------------------------------
+# 
+# I2C_BUS WRITE Transfer: Addr 0x22, Data '{127}		 Time:          3793864500
+# ---------------------------------------
+# 
+# I2C_BUS READ   Transfer: Addr 0x22, Data '{0}		 Time:          3813729500
+# ---------------------------------------
+# 
+# TEST_FLOW: Simulation Finished.
+# 
+# ** Note: $finish    : ../testbench/top.sv(200)
+#    Time: 38138335 ns  Iteration: 0  Instance: .top
+# Stopped at ../testbench/top.sv line 200
+# Break in Module top at ../testbench/top.sv line 200
+
+# Break key hit
+# SIGTERM received, Visualizer exiting.
+# Saving coverage database on exit...
+# Disable bg thread...
+# qwavedb_dumpvars : Simulation ending at [0 3813833500] 0
+# ========= Visualizer Dump Summary report =========
+# 	 #Design Ids       = 151
+# 	 #Assertion Ids    = 3
+# 	 #Message Ids      = 4
+# 	 #Total Ids        = 164
+# 	 #Swaps            = 20
+# 	  Id Memory        = 17.06 KB
+# 	  Swap Memory      = 100.00 MB
+# ========= End of Visualizer Dump Summary report =========
+# End time: 15:11:22 on Feb 27,2026, Elapsed time: 0:02:29
+# Errors: 0, Warnings: 0
+# Start  : Fri 27 Feb 2026 03:08:10 PM EST
+# End    : Fri 27 Feb 2026 03:11:22 PM EST
+# VMSize : 7067372 kB
+# VMPeak : 7229236 kB
+# MaxRSS : 266824 kB

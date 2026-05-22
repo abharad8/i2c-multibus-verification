@@ -1,0 +1,15 @@
+# testlist for ECE745 Project 4 — I2CMB coverage closure
+# Format: <test_name> -sv_seed <seed>
+#
+# Directed tests — each targets specific uncovered items in the test plan.
+test_directed_reg -sv_seed 1
+test_directed_repstart -sv_seed 1
+test_directed_sweep -sv_seed 1
+# Baseline test from proj_3
+test_main -sv_seed 100
+# Randomized tests with multiple seeds for broad data/addr coverage
+test_random -sv_seed 12345
+test_random -sv_seed 67890
+test_random -sv_seed 11111
+test_random -sv_seed 22222
+test_random -sv_seed 55555

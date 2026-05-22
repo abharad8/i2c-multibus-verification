@@ -1,0 +1,26 @@
+# Current time Sun Mar 29 14:48:37 2026
+# Program = vsim
+# Id = "2026.1"
+# Version = "2026.01"
+# Date = "Jan 25 2026"
+# Platform = "linux_x86_64"
+# Signature = 263cf61bb6a087aacdb252b2865e054d
+# 0    0x00007fefd88617a2: '../../../verification_ip/environment_packages/i2cmb_env_pkg/src/i2cmb_scoreboard.svh:51'
+# 1    0x00007fefd884904c: '../../../verification_ip/interface_packages/ncsu_pkg/src/ncsu_component.svh:21'
+# 2    0x00007fefd884e742: '../../../verification_ip/interface_packages/i2c_pkg/src/i2c_agent.svh:51'
+# 3    0x00007fefd884904c: '../../../verification_ip/interface_packages/ncsu_pkg/src/ncsu_component.svh:21'
+# 4    0x00007fefd885067d: '../../../verification_ip/interface_packages/i2c_pkg/src/i2c_monitor.svh:34'
+# 5    0x00007fefd8850954: '../../../verification_ip/interface_packages/i2c_pkg/src/i2c_monitor.svh:24'
+# 6    0x00007fefd884ec0e: '../../../verification_ip/interface_packages/i2c_pkg/src/i2c_agent.svh:56'
+# 7    0x000000000569ea36: '<unknown (@0x569ea36)>'
+# 8    0x00000000007fc869: '<unknown (@0x7fc869)>'
+# 9    0x00000000004b0a8e: '<unknown (@0x4b0a8e)>'
+# 10   0x0000000000855883: '<unknown (@0x855883)>'
+# 11   0x0000000000ef0d0e: '<unknown (@0xef0d0e)>'
+# 12   0x0000000000ec341d: '<unknown (@0xec341d)>'
+# 13   0x0000000000ede0f0: '<unknown (@0xede0f0)>'
+# 14   0x000000000125753d: '<unknown (@0x125753d)>'
+# 15   0x0000000005c27ded: '<unknown (@0x5c27ded)>'
+# End of Stack Trace
+
+

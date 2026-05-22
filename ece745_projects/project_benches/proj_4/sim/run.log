@@ -1,0 +1,328 @@
+# VISUALIZERROOT = '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls'
+# USER = 'abharad8'
+# Siemens software version 2026.1 (Build on Jan 25 2026)
+# Unpublished work. Copyright 2026 Siemens
+
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -do {set IterationLimit 140000; set NoQuitOnFinish 1; coverage attribute -name TESTNAME -value test_top; coverage save -onexit test_top.ucdb; do wave.do} -statslog qrun.out/stats_logp6njJk qrun_opt -appendlog -l run.log
+# Warning: The default value for the path separator will change from '.' to '/' in a future release and will be based on the value of PathSeparator in the ini file.
+# The -pathsep=. or -pathsep=/ command line option may be used to override the default and avoid any behavior change.
+# ** Note: (vsim-220) '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/modelsim.ini' is used as the ini file.
+# vsim -64 -onfinish stop -classdebug -uvmcontrol=all -msgmode both -permit_unmatched_virtual_intf -sv_seed 123456 -msglimit error -msglimitcount 20 -qwavedb=+livesim+signal+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc -lib qrun.out/work -visualizer=design.bin -statslog qrun.out/stats_logp6njJk qrun_opt -appendlog 
+# Start time: 20:54:42 on Apr 19,2026
+# Loading Siemens Visualizer shared object '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/libqvisualizer.so'
+
+# Initiating qwavedb class logging
+
+
+# Done initiating qwavedb class logging
+# //  Questa Sim-64
+# //  Version 2026.1 linux_x86_64 Jan 25 2026
+# //
+# // Unpublished work. Copyright 2026 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.i2c_if(fast)
+# Loading work.wb_if(fast)
+# Loading work.ncsu_pkg(fast)
+# Loading work.i2c_pkg(fast)
+# Loading work.wb_pkg(fast)
+# Loading work.i2cmb_env_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.i2c_if(fast__2)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.iicmb_pkg(body)
+# Loading work.iicmb_m_wb(str)#1
+# Loading work.iicmb_int_pkg(body)
+# Loading work.iicmb_m(str)#1
+
+# 20:54:44: Loading design data...
+# 20:54:44: Loaded  design units
+# 20:54:44: Loaded  design hierarchy
+# set IterationLimit 140000
+# 140000
+# set NoQuitOnFinish 1
+# 1
+# coverage attribute -name TESTNAME -value test_top
+
+# coverage save -onexit test_top.ucdb
+
+# do wave.do
+# 20:54:47: Loading waveform header...
+# 20:54:47: Loaded  waveform header
+# Static tasks and functions will be logged.
+# 	Arrays of 1 unpacked dimension inside classes will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb class logging
+# 
+# 	Loading class filter file '/mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt'
+# 
+# qwavedb_dumpvars: Done initiating qwavedb class logging
+# 	Arrays of 1 unpacked dimension will be logged if they have 1024 or fewer elements
+# qwavedb_dumpvars: Initiating qwavedb waveform capturing
+# 
+# 	 Class Filter File used = /mnt/apps/public/COE/mg_apps/questa2026.1/questasim/linux_x86_64/VisualizerRls/bin/../config/uvmclassfilter.txt
+# Info: Enabling parallel (multi-threaded) wave dumping.
+# 
+# qwavedb_dumpvars: Done initiating qwavedb waveform capturing
+# 
+
+# ----------------------------------------------------------------
+# //  NCSU Package 
+# //  Version 1.0a
+# ----------------------------------------------------------------
+# 
+# 
+# NCSU_INFO:Time                    0:ncsu_component::build():  of tst.env.wb_agent called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of tst.env.wb_agent.driver called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of tst.env.wb_agent.monitor called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of tst.env.i2c_agent called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of tst.env.i2c_agent.driver called
+# NCSU_INFO:Time                    0:ncsu_component::build():  of tst.env.i2c_agent.monitor called
+# [GEN] Running test: test_main
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x00(0) 		19408500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x01(1) 		39274500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x02(2) 		59140500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x03(3) 		79006500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x04(4) 		98872500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x05(5) 		118738500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x06(6) 		138604500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x07(7) 		158470500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x08(8) 		178336500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x09(9) 		198202500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x0a(10) 		218068500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x0b(11) 		237934500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x0c(12) 		257800500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x0d(13) 		277666500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x0e(14) 		297532500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x0f(15) 		317398500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x10(16) 		337264500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x11(17) 		357130500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x12(18) 		376996500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x13(19) 		396862500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x14(20) 		416728500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x15(21) 		436594500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x16(22) 		456460500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x17(23) 		476326500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x18(24) 		496192500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x19(25) 		516058500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x1a(26) 		535924500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x1b(27) 		555790500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x1c(28) 		575656500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x1d(29) 		595522500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x1e(30) 		615388500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x1f(31) 		635254500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x64(100) 		655119500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x65(101) 		674984500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x66(102) 		694849500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x67(103) 		714714500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x68(104) 		734579500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x69(105) 		754444500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x6a(106) 		774309500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x6b(107) 		794174500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x6c(108) 		814039500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x6d(109) 		833904500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x6e(110) 		853769500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x6f(111) 		873634500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x70(112) 		893499500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x71(113) 		913364500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x72(114) 		933229500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x73(115) 		953094500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x74(116) 		972959500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x75(117) 		992824500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x76(118) 		1012689500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x77(119) 		1032554500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x78(120) 		1052419500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x79(121) 		1072284500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x7a(122) 		1092149500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x7b(123) 		1112014500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x7c(124) 		1131879500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x7d(125) 		1151744500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x7e(126) 		1171609500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x7f(127) 		1191474500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x80(128) 		1211339500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x81(129) 		1231204500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x82(130) 		1251069500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x83(131) 		1270934500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x40(64) 		1290800500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x3f(63) 		1310665500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x41(65) 		1330531500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x3e(62) 		1350396500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x42(66) 		1370262500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x3d(61) 		1390127500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x43(67) 		1409993500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x3c(60) 		1429858500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x44(68) 		1449724500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x3b(59) 		1469589500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x45(69) 		1489455500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x3a(58) 		1509320500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x46(70) 		1529186500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x39(57) 		1549051500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x47(71) 		1568917500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x38(56) 		1588782500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x48(72) 		1608648500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x37(55) 		1628513500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x49(73) 		1648379500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x36(54) 		1668244500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x4a(74) 		1688110500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x35(53) 		1707975500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x4b(75) 		1727841500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x34(52) 		1747706500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x4c(76) 		1767572500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x33(51) 		1787437500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x4d(77) 		1807303500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x32(50) 		1827168500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x4e(78) 		1847034500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x31(49) 		1866899500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x4f(79) 		1886765500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x30(48) 		1906630500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x50(80) 		1926496500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x2f(47) 		1946361500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x51(81) 		1966227500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x2e(46) 		1986092500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x52(82) 		2005958500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x2d(45) 		2025823500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x53(83) 		2045689500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x2c(44) 		2065554500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x54(84) 		2085420500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x2b(43) 		2105285500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x55(85) 		2125151500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x2a(42) 		2145016500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x56(86) 		2164882500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x29(41) 		2184747500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x57(87) 		2204613500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x28(40) 		2224478500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x58(88) 		2244344500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x27(39) 		2264209500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x59(89) 		2284075500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x26(38) 		2303940500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x5a(90) 		2323806500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x25(37) 		2343671500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x5b(91) 		2363537500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x24(36) 		2383402500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x5c(92) 		2403268500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x23(35) 		2423133500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x5d(93) 		2442999500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x22(34) 		2462864500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x5e(94) 		2482730500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x21(33) 		2502595500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x5f(95) 		2522461500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x20(32) 		2542326500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x60(96) 		2562192500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x1f(31) 		2582057500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x61(97) 		2601923500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x1e(30) 		2621788500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x62(98) 		2641654500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x1d(29) 		2661519500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x63(99) 		2681385500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x1c(28) 		2701250500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x64(100) 		2721116500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x1b(27) 		2740981500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x65(101) 		2760847500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x1a(26) 		2780712500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x66(102) 		2800578500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x19(25) 		2820443500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x67(103) 		2840309500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x18(24) 		2860174500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x68(104) 		2880040500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x17(23) 		2899905500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x69(105) 		2919771500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x16(22) 		2939636500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x6a(106) 		2959502500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x15(21) 		2979367500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x6b(107) 		2999233500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x14(20) 		3019098500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x6c(108) 		3038964500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x13(19) 		3058829500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x6d(109) 		3078695500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x12(18) 		3098560500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x6e(110) 		3118426500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x11(17) 		3138291500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x6f(111) 		3158157500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x10(16) 		3178022500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x70(112) 		3197888500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x0f(15) 		3217753500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x71(113) 		3237619500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x0e(14) 		3257484500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x72(114) 		3277350500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x0d(13) 		3297215500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x73(115) 		3317081500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x0c(12) 		3336946500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x74(116) 		3356812500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x0b(11) 		3376677500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x75(117) 		3396543500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x0a(10) 		3416408500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x76(118) 		3436274500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x09(9) 		3456139500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x77(119) 		3476005500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x08(8) 		3495870500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x78(120) 		3515736500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x07(7) 		3535601500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x79(121) 		3555467500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x06(6) 		3575332500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x7a(122) 		3595198500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x05(5) 		3615063500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x7b(123) 		3634929500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x04(4) 		3654794500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x7c(124) 		3674660500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x03(3) 		3694525500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x7d(125) 		3714391500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x02(2) 		3734256500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x7e(126) 		3754122500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x01(1) 		3773987500
+# SCOREBOARD: Success [WRITE]: addr=0x22  data=0x7f(127) 		3793853500
+# SCOREBOARD: Success [READ ]: addr=0x22  data=0x00(0) 		3813718500
+# 
+# ============================================================
+#   SCOREBOARD RESULT: PASS=192  FAIL=0  TOTAL=192
+# ============================================================
+# Testbench run() completed. Finishing simulation.
+# ** Note: $finish    : ../testbench/top.sv(347)
+#    Time: 38137215 ns  Iteration: 1  Instance: .top
+# Stopped at ../testbench/top.sv line 347
+# Break in Module top at ../testbench/top.sv line 347
+# 20:58:10: Loading waveform header...
+# 20:58:10: Loaded  waveform header
+
+# Break key hit
+
+# Break key hit
+
+# Break key hit
+# SIGTERM received, Visualizer exiting.
+
+# Coverage saving has been started
+# Coverage database has been saved successfully.
+# Disable bg thread...
+# qwavedb_dumpvars : Simulation ending at [0 3813721500] 0
+# 
+# 
+# ========= Visualizer Dump Summary report =========
+# 	 #Design Ids       = 147
+# 	 #1Bit Ids         = 81
+# 	 #Assertion Ids    = 3
+# 	 #Class Ids        = 365 (Recycled = 0)
+# 	 #Message Ids      = 4
+# 	 #Total Ids        = 525
+# 	 #Swaps            = 11
+# 	  Id Memory        = 54.60 KB
+# 	  Swap Memory      = 100.00 MB
+# ========= End of Visualizer Dump Summary report =========
+# End time: 21:00:01 on Apr 19,2026, Elapsed time: 0:05:19
+# Errors: 0, Warnings: 0
+# Start  : Sun 19 Apr 2026 08:54:26 PM EDT
+# End    : Sun 19 Apr 2026 09:00:01 PM EDT
+# VMSize : 7032784 kB
+# VMPeak : 7176284 kB
+# MaxRSS : 293120 kB
